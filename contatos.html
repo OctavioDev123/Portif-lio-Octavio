@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="StyleContatos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="imagens/casa.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+    <title>Contatos</title>
+
+</head>
+
+<body>
+
+    <header id="menu">
+
+        <img src="imagens/octavio.jpeg" class="logo" alt="Minha foto">
+
+        <h1>Portifólio e Currículo </h1>
+
+        <h2>Octavio de Souza Oliveira Ferreira</h2>
+        <nav>
+            <a class="links1" href="index.html"> Currículo</a>
+            <a class="links1" href="portifolio.html"> Portifólio</a>
+            <a class="links1" href="contatos.html"> Contatos</a>
+        </nav>
+    </header>
+
+    <div class="info1">
+
+        <h3>Informações Pessoais</h3>
+        Rua Limoeiro, SP, São Paulo, (11) 99301-7321, octavio.souzaof@gmail.com, Brasileiro e Solteiro
+    </div>
+
+
+    <form action="mailto:octavio.souzaof@gmail.com" method="post" enctype="text/plain">
+
+
+        <fieldset id="usuario">
+
+            <legend>IDENTIFICAÇÃO DO USUÁRIO</legend>
+
+            <P> Descrição do Usuário:
+                <label for="Descrição do Usuário"></label>
+                <input type="text" id="cnom" size="50" so maxlength="45" placeholder="Digite aqui seu Nome Completo"
+                    required autocomplete="on" autofocus>
+            </P>
+
+            <p> Senha:
+                <label for="Senha"></label>
+                <input type="Senha" id="Senha" size="12" maxlength="8" placeholder="Digite uma senha">
+                </input>
+            </p>
+
+            <p> Email:
+                <label for="Email"></label>
+                <input type="Email" id="cemail" size="30" maxlength="45" placeholder="Digite seu E-mail">
+                </input>
+            </p>
+
+            <fieldset id="sexo">
+                <legend>Sexo</legend>
+                <p><input type="radio" name="sexo" id="cmasc" checked> <label for="">Masculino</label></p>
+
+                <p><input type="radio" name="sexo" id="cfem"> <label for="">Feminino</label></p>
+
+                <p><input type="radio" name="sexo" id="coutro"> <label for="">Outro</label></p>
+            </fieldset>
+            <p>
+                <label for="">Data de Nascimento</label>
+                <input type="date" name="nasc" id="cnasc">
+            </p>
+        </fieldset>
+
+        </fieldset>
+
+        <fieldset id="endereco">
+
+            <legend>ENDEREÇO DO USUÁRIO</legend>
+
+            <P> Logradouro:
+                <label for="Logradouro"></label>
+                <input type="text" id="Rua" size="50" so maxlength="50" placeholder="Rua, Av, Trav..." required
+                    autocomplete="on" autofocus>
+            </P>
+
+            <P> Numero:
+                <label for="Estado"></label>
+                <input type="text" id="cnom" size="50" so maxlength="45" placeholder="Digite aqui seu Nome Completo"
+                    required autocomplete="on" autofocus>
+            </P>
+
+            <p>
+                <label for="">Estado</label>
+            </p>
+            <select name="Estado" id="cestado">
+                <option value="AC - Acre">AC - Acre</option>
+                <option value="AL - Alagoas">AL - Alagoas</option>
+                <option value="AP - Amapá">AP - Amapá</option>
+                <option value="AM - Amazonas">AM - Amazonas</option>
+                <option value="BA - Bahia">BA - Bahia</option>
+                <option value="CE - Ceará">CE - Ceará</option>
+                <option value="DF - Distrito Federal">DF - Distrito Federal</option>
+                <option value="ES - Espírito Santo">ES - Espírito Santo</option>
+                <option value="GO - Goiás">GO - Goiás</option>
+                <option value="MA - Maranhão">MA - Maranhão</option>
+                <option value="MT - Mato Grosso">MT - Mato Grosso</option>
+                <option value="MS - Mato Grosso do Sul">MS - Mato Grosso do Sul</option>
+                <option value="MG - Minas Gerais">MG - Minas Gerais</option>
+                <option value="PA - Pará">PA - Pará</option>
+                <option value="PB - Paraíba">PB - Paraíba</option>
+                <option value="PR - Paraná">PR - Paraná</option>
+                <option value="PE - Pernambuco">PE - Pernambuco</option>
+                <option value="PI - Piauí">PI - Piauí</option>
+                <option value="RJ - Rio de Janeiro">RJ - Rio de Janeiro</option>
+                <option value="RN - Rio Grande do Norte">RN - Rio Grande do Norte</option>
+                <option value="RS - Rio Grande do Sul">RS - Rio Grande do Sul</option>
+                <option value="RO - Rondônia">RO - Rondônia</option>
+                <option value="RR - Roraima">RR - Roraima</option>
+                <option value="SC - Santa Catarina">SC - Santa Catarina</option>
+                <option value="SP - São Paulo">SP - São Paulo</option>
+                <option value="SE - Sergipe">SE - Sergipe</option>
+                <option value="TO - Tocantins">TO - Tocantins</option>
+            </select>
+
+            <P> Cidade:
+                <label for="Cidade"></label>
+                <input type="text" id="Cidade" size="40" maxlength="50" placeholder="Cidade" required autocomplete="on"
+                    autofocus>
+            </P>
+
+        </fieldset>
+
+        <fieldset id="mensagem">
+            <Legend>MENSAGEM DO USUÁRIO</Legend>
+
+            <p>
+                <label for="MENSAGEM">Mensagem</label>
+            </p>
+
+            <p>
+                <textarea name="msg" id="cmsg" cols="50" rows="10" placeholder="Digite aqui sua Mensagem"
+                    maxlength="1000"></textarea>
+            </p>
+
+        </fieldset>
+
+        <input type="button" value="Enviar" class="btn" name="Enviar">
+
+        <input type="reset" value="Limpar" class="btn" name="Limpar">
+
+    </form>
+
+    <footer>
+        Portifólio® - 2025 Designer Octavio.
+    </footer>
+
+</body>
+
+</html>

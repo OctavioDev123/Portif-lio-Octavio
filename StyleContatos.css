@@ -1,0 +1,53 @@
+form {
+    width: 700px;
+    margin: auto 20rem auto 21rem;
+}
+
+fieldset {
+    border: 2px solid white;
+    margin: 20px;
+}
+
+fieldset #sexo {
+        width: 200px;
+        font: 1vw verdana;
+}
+
+legend {
+    color: rgb(255, 251, 0);
+    font: 1.3vw verdana;
+    font-weight: 200px;
+}
+
+p {
+    color: aliceblue;
+}
+
+input.btn {
+    background-color: black;
+    color: white;
+    padding: 7px;
+    margin: 5px;
+    font: 1.3vw verdana;
+    border-radius: 2px;
+    border: none;
+}
+
+input.btn:hover {
+    background-color: yellow;
+    color: black;
+    transition: 3s;
+}
+
+fieldset#usuario {
+    background: url("imagens/usuario.png") no-repeat 95% 95%;
+}
+
+fieldset#endereco {
+    background: url("imagens/casa.png") no-repeat 95% 95%;
+}
+
+
+fieldset#mensagem {
+    background: url("imagens/envelope.png") no-repeat 95% 95%;
+}
